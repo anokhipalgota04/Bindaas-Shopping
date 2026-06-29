@@ -1,0 +1,387 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Aero Ultralight Laptop",
+      "slug": "aero-ultralight-laptop",
+      "description": "An incredibly thin and light laptop designed for professionals on the go. Features an anodized aluminum chassis, a stunning 14-inch QHD+ display with vibrant colors, and the latest energy-efficient processor. Incredible battery life up to 18 hours.",
+      "brand": "Apex",
+      "category": "Laptops",
+      "tags": [
+        "laptop",
+        "ultrabook",
+        "productivity",
+        "apex"
+      ],
+      "status": "active",
+      "condition": "new",
+      "imageUrls": [
+        "https://media-ik.croma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/316655_0_ypho5p.png?tr=w-640",
+        "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800&auto=format&fit=crop&q=60"
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "id": "v1-1",
+          "label": "Intel Core Ultra 7 / 16GB RAM / 512GB SSD",
+          "sku": "APX-AERO-U7-16-512",
+          "price": 129900,
+          "compareAtPrice": 149900,
+          "stock": 12,
+          "attributes": {
+            "CPU": "Core Ultra 7",
+            "RAM": "16GB",
+            "Storage": "512GB"
+          }
+        },
+        {
+          "id": "v1-2",
+          "label": "Intel Core Ultra 9 / 32GB RAM / 1TB SSD",
+          "sku": "APX-AERO-U9-32-1T",
+          "price": 169900,
+          "compareAtPrice": 189900,
+          "stock": 5,
+          "attributes": {
+            "CPU": "Core Ultra 9",
+            "RAM": "32GB",
+            "Storage": "1TB"
+          }
+        }
+      ],
+      "createdAt": "2026-06-01T10:00:00Z",
+      "updatedAt": "2026-06-29T06:42:56.043Z"
+    },
+    {
+      "id": "p2",
+      "name": "Chronos Smartwatch v2",
+      "slug": "chronos-smartwatch-v2",
+      "description": "Keep track of your active lifestyle with Chronos v2. Built-in GPS, multi-sport tracking, sleep analysis, and blood oxygen monitoring. A gorgeous round AMOLED touchscreen display with customizable watch faces and up to 7 days of battery life.",
+      "brand": "Chronos",
+      "category": "Wearables",
+      "tags": [
+        "smartwatch",
+        "wearable",
+        "fitness",
+        "chronos"
+      ],
+      "status": "active",
+      "condition": "new",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&auto=format&fit=crop&q=60",
+        "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800&auto=format&fit=crop&q=60"
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "id": "v2-1",
+          "label": "Black Titanium / Silicon Band",
+          "sku": "CHR-CH2-BLK-TI",
+          "price": 24900,
+          "compareAtPrice": 29900,
+          "stock": 35,
+          "attributes": {
+            "Material": "Titanium",
+            "Color": "Black",
+            "Strap": "Silicon"
+          }
+        },
+        {
+          "id": "v2-2",
+          "label": "Silver Titanium / Milanese Loop",
+          "sku": "CHR-CH2-SLV-MIL",
+          "price": 29900,
+          "stock": 18,
+          "attributes": {
+            "Material": "Titanium",
+            "Color": "Silver",
+            "Strap": "Metal Link"
+          }
+        }
+      ],
+      "createdAt": "2026-06-05T09:30:00Z",
+      "updatedAt": "2026-06-05T09:30:00Z"
+    },
+    {
+      "id": "p3",
+      "name": "Vortex Pro ANC Headphones",
+      "slug": "vortex-pro-anc-headphones",
+      "description": "Immerse yourself in pure high-fidelity sound. Features industry-leading Active Noise Cancellation (ANC), ambient sound mode, custom acoustic drivers, and spatial audio with dynamic head tracking. Premium memory foam earcups for all-day comfort.",
+      "brand": "Vortex",
+      "category": "Audio",
+      "tags": [
+        "headphones",
+        "anc",
+        "audio",
+        "vortex"
+      ],
+      "status": "active",
+      "condition": "new",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=60"
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "id": "v3-1",
+          "label": "Matte Black",
+          "sku": "VTX-PRO-BLK",
+          "price": 19900,
+          "compareAtPrice": 24900,
+          "stock": 42,
+          "attributes": {
+            "Color": "Black"
+          }
+        },
+        {
+          "id": "v3-2",
+          "label": "Arctic White",
+          "sku": "VTX-PRO-WHT",
+          "price": 19900,
+          "compareAtPrice": 24900,
+          "stock": 0,
+          "attributes": {
+            "Color": "White"
+          }
+        }
+      ],
+      "createdAt": "2026-06-10T14:20:00Z",
+      "updatedAt": "2026-06-20T16:00:00Z"
+    },
+    {
+      "id": "p4",
+      "name": "Nimbus Ergonomic Office Chair",
+      "slug": "nimbus-ergonomic-office-chair",
+      "description": "Designed for premium posture support and comfort. Built with high-tensile breathable mesh, adjustable 3D armrests, dynamic lumbar support, and tilt tension control. Heavy-duty aluminum wheelbase that supports up to 300 lbs.",
+      "brand": "ErgoDesign",
+      "category": "Furniture",
+      "tags": [
+        "chair",
+        "ergonomic",
+        "furniture",
+        "office"
+      ],
+      "status": "active",
+      "condition": "new",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=800&auto=format&fit=crop&q=60"
+      ],
+      "featured": false,
+      "variants": [
+        {
+          "id": "v4-1",
+          "label": "Space Gray Mesh",
+          "sku": "ERG-NIM-GRY",
+          "price": 34900,
+          "compareAtPrice": 42900,
+          "stock": 8,
+          "attributes": {}
+        }
+      ],
+      "createdAt": "2026-06-12T08:00:00Z",
+      "updatedAt": "2026-06-29T08:25:49.085Z"
+    },
+    {
+      "id": "p5",
+      "name": "Spectra mechanical keyboard (Refurbished)",
+      "slug": "spectra-mechanical-keyboard-refurbished",
+      "description": "Full-sized layout premium hot-swappable mechanical keyboard featuring tactile brown switches, dual-shot PBT keycaps, and customizable per-key RGB backlighting. Refurbished directly by the manufacturer to look and function like new.",
+      "brand": "Apex",
+      "category": "Peripherals",
+      "tags": [
+        "keyboard",
+        "mechanical",
+        "gaming",
+        "apex"
+      ],
+      "status": "active",
+      "condition": "refurbished",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=60"
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "id": "v5-1",
+          "label": "RGB Backlight / Brown Switches",
+          "sku": "APX-SPEC-BRN-REF",
+          "price": 8900,
+          "compareAtPrice": 12900,
+          "stock": 15,
+          "attributes": {}
+        }
+      ],
+      "createdAt": "2026-06-14T11:15:00Z",
+      "updatedAt": "2026-06-29T08:24:53.298Z"
+    },
+    {
+      "id": "p6",
+      "name": "Draft Product - Smart Flask",
+      "slug": "draft-product-smart-flask",
+      "description": "Insulated stainless steel water bottle with an LED temperature display on the cap, built-in hydration reminders, and 24-hour cold retention. Still in draft phase.",
+      "brand": "Apex",
+      "category": "Lifestyle",
+      "tags": [
+        "flask",
+        "smart",
+        "lifestyle"
+      ],
+      "status": "discontinued",
+      "condition": "new",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&auto=format&fit=crop&q=60"
+      ],
+      "featured": false,
+      "variants": [
+        {
+          "id": "v6-1",
+          "label": "Matte Slate 500ml",
+          "sku": "APX-FLK-SLT-500",
+          "price": 4900,
+          "stock": 0,
+          "attributes": {
+            "Capacity": "500ml",
+            "Color": "Slate"
+          }
+        }
+      ],
+      "createdAt": "2026-06-18T10:00:00Z",
+      "updatedAt": "2026-06-29T07:36:25.162Z"
+    },
+    {
+      "name": "Asus Laptop",
+      "slug": "asus-laptop",
+      "brand": "Asus",
+      "category": "Laptops",
+      "description": "This laptop is great  to use",
+      "tags": [
+        "laptop",
+        "portable",
+        "great"
+      ],
+      "status": "active",
+      "condition": "new",
+      "imageUrls": [
+        "https://media-ik.croma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/322265_0_Zz9TWBBdZ.png?updatedAt=1776331714115&tr=w-640",
+        "https://media-ik.croma.com/Croma%20Assets/Computers%20Peripherals/Laptop/Images/322265_1_bMW-D38T3.png?updatedAt=1778487281752&tr=w-640"
+      ],
+      "featured": false,
+      "variants": [
+        {
+          "id": "v_p_9rjyo828k_0_24mna",
+          "label": "Red",
+          "sku": "ASUS-90-KM",
+          "price": 7800,
+          "compareAtPrice": 10000,
+          "stock": 100,
+          "attributes": {}
+        },
+        {
+          "id": "v_p_9rjyo828k_1_3oan4",
+          "label": "Blue",
+          "sku": "ASUS-100-KM",
+          "price": 7800,
+          "compareAtPrice": 11000,
+          "stock": 100,
+          "attributes": {}
+        }
+      ],
+      "id": "p_9rjyo828k",
+      "createdAt": "2026-06-29T06:24:44.834Z",
+      "updatedAt": "2026-06-29T06:45:14.772Z"
+    },
+    {
+      "name": "Yoga Mat",
+      "slug": "yoga-mat",
+      "brand": "Divine ",
+      "category": "Fitness",
+      "description": "Yoga mat helps you to do yoga",
+      "tags": [
+        "fitness",
+        "health",
+        "yoga"
+      ],
+      "status": "active",
+      "condition": "new",
+      "imageUrls": [
+        "https://img.magnific.com/free-photo/still-life-yoga-equipment_23-2151725313.jpg?semt=ais_hybrid&w=740&q=80",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVZiNIcJ8WcH0KzAPDcU0yVHV_klNxLtTewA&s"
+      ],
+      "featured": true,
+      "variants": [
+        {
+          "id": "v_p_do8zg6bv9_0_ta145",
+          "label": "Red",
+          "sku": "YOGA-M100",
+          "price": 958,
+          "compareAtPrice": 1437,
+          "stock": 100,
+          "attributes": {}
+        },
+        {
+          "id": "v_p_do8zg6bv9_1_xezca",
+          "label": "Black",
+          "sku": "YOGA-M-400",
+          "price": 1198,
+          "compareAtPrice": 1437,
+          "stock": 100,
+          "attributes": {}
+        }
+      ],
+      "id": "p_do8zg6bv9",
+      "createdAt": "2026-06-29T07:57:54.534Z",
+      "updatedAt": "2026-06-29T08:24:00.601Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "productId": "p1",
+      "reviewerName": "David K.",
+      "rating": 5,
+      "title": "Incredible Machine",
+      "body": "Extremely fast, light, and the battery literally lasts me all day without bringing a charger to my workspace. Display is razor sharp.",
+      "verified": true,
+      "createdAt": "2026-06-16T10:30:00Z"
+    },
+    {
+      "id": "r2",
+      "productId": "p1",
+      "reviewerName": "Sarah M.",
+      "rating": 4,
+      "title": "Great but price is premium",
+      "body": "Build quality is top tier. Keyboard is wonderful to type on. Wish it had one more USB-A port but the USB-C coverage is nice.",
+      "verified": true,
+      "createdAt": "2026-06-17T15:20:00Z"
+    },
+    {
+      "id": "r3",
+      "productId": "p2",
+      "reviewerName": "John D.",
+      "rating": 5,
+      "title": "Vastly Improved over v1",
+      "body": "GPS connects instantly and sleep tracking matches my Ring statistics closely. AMOLED screen is bright even in full sunlight.",
+      "verified": true,
+      "createdAt": "2026-06-08T08:12:00Z"
+    },
+    {
+      "id": "r4",
+      "productId": "p3",
+      "reviewerName": "Emma W.",
+      "rating": 4,
+      "title": "Awesome sound, decent comfort",
+      "body": "ANC is truly outstanding. Blocks out the city transit completely. It sits slightly snug on my ears but the foam helps.",
+      "verified": true,
+      "createdAt": "2026-06-21T18:45:00Z"
+    },
+    {
+      "productId": "p3",
+      "reviewerName": "anokhi",
+      "rating": 4,
+      "title": "Nice product",
+      "body": "I like the headphones",
+      "id": "r_clfink8kd",
+      "verified": false,
+      "createdAt": "2026-06-29T06:20:48.066Z"
+    }
+  ]
+}
