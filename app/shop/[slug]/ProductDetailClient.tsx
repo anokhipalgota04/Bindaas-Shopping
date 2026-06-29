@@ -317,7 +317,7 @@ export const ProductDetailClient: React.FC<ProductDetailClientProps> = ({ produc
                   placeholder="e.g. David K."
                   value={reviewerName}
                   onChange={(e) => setReviewerName(e.target.value)}
-                  className="w-full px-3 py-2 text-sm bg-zinc-50 border border-zinc-250 dark:border-zinc-700 dark:bg-zinc-850 rounded-xl focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-500"
+                  className="w-full px-3 py-2 text-sm text-black bg-zinc-50 border border-zinc-250 dark:border-zinc-700 dark:bg-zinc-850 rounded-xl focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-500"
                   required
                 />
               </div>
@@ -336,7 +336,7 @@ export const ProductDetailClient: React.FC<ProductDetailClientProps> = ({ produc
                   placeholder="e.g. Highly Recommended"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  className="w-full px-3 py-2 text-sm bg-zinc-50 border border-zinc-250 dark:border-zinc-700 dark:bg-zinc-850 rounded-xl focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-500"
+                  className="w-full text-black px-3 py-2 text-sm bg-zinc-50 border border-zinc-250 dark:border-zinc-700 dark:bg-zinc-850 rounded-xl focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-500"
                   required
                 />
               </div>
@@ -349,7 +349,7 @@ export const ProductDetailClient: React.FC<ProductDetailClientProps> = ({ produc
                   rows={4}
                   value={body}
                   onChange={(e) => setBody(e.target.value)}
-                  className="w-full px-3 py-2 text-sm bg-zinc-50 border border-zinc-250 dark:border-zinc-700 dark:bg-zinc-850 rounded-xl focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-500 resize-none"
+                  className="w-full text-black px-3 py-2 text-sm bg-zinc-50 border border-zinc-250 dark:border-zinc-700 dark:bg-zinc-850 rounded-xl focus:outline-none focus:ring-2 focus:ring-zinc-400 dark:focus:ring-zinc-500 resize-none"
                   required
                 ></textarea>
               </div>

@@ -330,6 +330,34 @@
       "id": "p_do8zg6bv9",
       "createdAt": "2026-06-29T07:57:54.534Z",
       "updatedAt": "2026-06-29T08:24:00.601Z"
+    },
+    {
+      "name": "sdf",
+      "slug": "sdf",
+      "brand": "sfs",
+      "category": "sfs",
+      "description": "sfs",
+      "tags": [
+        "sfsf"
+      ],
+      "status": "active",
+      "condition": "used",
+      "imageUrls": [],
+      "featured": false,
+      "variants": [
+        {
+          "id": "v_p_44se4gi2j_0_6u1px",
+          "label": "sfs",
+          "sku": "SFS",
+          "price": 120,
+          "compareAtPrice": 5988,
+          "stock": 1000,
+          "attributes": {}
+        }
+      ],
+      "id": "p_44se4gi2j",
+      "createdAt": "2026-06-29T09:28:53.721Z",
+      "updatedAt": "2026-06-29T11:05:46.418Z"
     }
   ],
   "reviews": [
@@ -382,6 +410,26 @@
       "id": "r_clfink8kd",
       "verified": false,
       "createdAt": "2026-06-29T06:20:48.066Z"
+    },
+    {
+      "productId": "p_do8zg6bv9",
+      "reviewerName": "anokhi",
+      "rating": 5,
+      "title": "nice product",
+      "body": "i love the product",
+      "id": "r_p6tcdphtg",
+      "verified": false,
+      "createdAt": "2026-06-29T09:25:08.595Z"
+    },
+    {
+      "productId": "p_44se4gi2j",
+      "reviewerName": "hi",
+      "rating": 1,
+      "title": "hh",
+      "body": "hh",
+      "id": "r_x6rlelpue",
+      "verified": false,
+      "createdAt": "2026-06-29T11:07:02.393Z"
     }
   ]
 }

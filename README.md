@@ -3,10 +3,10 @@
 A premium, type-safe Product Catalog and Review Management system built with **Next.js 14+ (App Router)**, **Redux Toolkit**, and **Tailwind CSS**. It incorporates role-based route protection via Next.js Middleware, custom react hooks, local filesystem mock DB persistence with in-memory fallbacks for serverless hosts, and a fully polished user interface.
 
 ## 🚀 Live Demo & Repository
-*   **Vercel Deployment URL**: [https://apex-catalog-management.vercel.app](https://apex-catalog-management.vercel.app)
-*   **Repository**: [https://github.com/lcom-downloads/react-exam](https://github.com/lcom-downloads/react-exam)
+*   **Vercel Deployment URL**: [https://bindaas-shopping.vercel.app/admin/products]
 
----
+
+
 
 ## 🛠️ Tech Stack & Features
 

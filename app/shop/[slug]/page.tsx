@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!product || product.status !== "active") {
     return {
-      title: "Product Not Found | Apex Catalog",
+      title: "Product Not Found ",
     };
   }
 
